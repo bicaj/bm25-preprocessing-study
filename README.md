@@ -115,7 +115,7 @@ python src/dense.py --model stella --sets longmemeval_m/turn --output scratch/fu
 - [original/](original/) contains my research question, initial program and decision rules, along with the literature notes and earlier results.
 - [src/](src/) and [tests/](tests/) contain the analysis programs and tests.
 
-## Use of Claude
+## Use of AI
 
 I used Claude as a tutor to explain concepts and answer questions. It also helped me recall Python syntax when needed, reviewed my code, and gave feedback on the project as a whole. GPT was used to format the report in Typst.
 
