@@ -117,7 +117,7 @@ python src/dense.py --model stella --sets longmemeval_m/turn --output scratch/fu
 
 ## Use of Claude
 
-I used Claude as a tutor to explain concepts and answer questions. It also helped me recall Python syntax when needed, reviewed my code, and gave feedback on the project as a whole.
+I used Claude as a tutor to explain concepts and answer questions. It also helped me recall Python syntax when needed, reviewed my code, and gave feedback on the project as a whole. GPT was used to format the report in Typst.
 
 ## Sources and licenses
 
