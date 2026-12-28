@@ -1,0 +1,128 @@
+[
+  {
+    "group": "locomo",
+    "path": "data/locomo10.json",
+    "url": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/data/locomo10.json",
+    "bytes": 2805274,
+    "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4"
+  },
+  {
+    "group": "longmemeval_s",
+    "path": "data/longmemeval_s_cleaned.json",
+    "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/98d7416c24c778c2fee6e6f3006e7a073259d48f/longmemeval_s_cleaned.json",
+    "bytes": 277383467,
+    "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+  },
+  {
+    "group": "longmemeval_m",
+    "path": "data/longmemeval_m_cleaned.json",
+    "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned/resolve/98d7416c24c778c2fee6e6f3006e7a073259d48f/longmemeval_m_cleaned.json",
+    "bytes": 2737100077,
+    "sha256": "9d79e5524794a2e6900a3aa9cb7d9152c5a3e8319c9a87c25494ba1eacee495f"
+  },
+  {
+    "group": "scifact",
+    "path": "data/scifact.zip",
+    "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+    "bytes": 2816079,
+    "sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+  },
+  {
+    "group": "nfcorpus",
+    "path": "data/nfcorpus.zip",
+    "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+    "bytes": 2448432,
+    "sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+  },
+  {
+    "group": "gorilla",
+    "path": "data/torchhub_api.jsonl",
+    "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/data/api/torchhub_api.jsonl",
+    "bytes": 127463,
+    "sha256": "30c762a4f8ae1be605aa45c74669e8b64a806fa4f3be52bd625199000540b080"
+  },
+  {
+    "group": "gorilla",
+    "path": "data/torchhub_0_shot.jsonl",
+    "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/gorilla/eval/eval-data/questions/torchhub/questions_torchhub_0_shot.jsonl",
+    "bytes": 34448,
+    "sha256": "4200d6cb154c62fb459c452829ce5ab7d474a9f5b1e69b7215b131c2fee96a87"
+  },
+  {
+    "group": "gorilla",
+    "path": "data/torchhub_oracle.jsonl",
+    "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/gorilla/eval/eval-data/questions/torchhub/questions_torchhub_oracle.jsonl",
+    "bytes": 305333,
+    "sha256": "691ffc6094e9d146635765a7fe48a2be781e45753fbe16841a47643f4c4308de"
+  },
+  {
+    "group": "gorilla",
+    "path": "data/torchhub_bm25.jsonl",
+    "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/gorilla/eval/eval-data/questions/torchhub/questions_torchhub_bm25.jsonl",
+    "bytes": 342860,
+    "sha256": "f8bf813491b41b8ad28e3d642a0ddbc9dcb385c6733d7f1b046afd48203d97bc"
+  },
+  {
+    "group": "longbench",
+    "path": "data/longbench.zip",
+    "url": "https://huggingface.co/datasets/zai-org/LongBench/resolve/5e628be450b7e67fb7ae6e201bd6d8f7056f7672/data.zip",
+    "bytes": 113932529,
+    "sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64"
+  },
+  {
+    "group": "stella",
+    "path": "models/stella/onnx/model_quantized.onnx",
+    "url": "https://huggingface.co/NovaSearch/stella_en_1.5B_v5/resolve/7817065102fd9e1b031fe874e910c01f40b2f001/onnx/model_quantized.onnx",
+    "bytes": 1680550066,
+    "sha256": "a6f518a13be278e5b8e23b84558676c5646cd5026217f3c3e968d39b80a71718"
+  },
+  {
+    "group": "stella",
+    "path": "models/stella/tokenizer.json",
+    "url": "https://huggingface.co/NovaSearch/stella_en_1.5B_v5/resolve/7817065102fd9e1b031fe874e910c01f40b2f001/tokenizer.json",
+    "bytes": 7028814,
+    "sha256": "5343fd4ec6a5845897db6b44347d529b46cff37380027ff3a8f096cf9bb1c85d"
+  },
+  {
+    "group": "mini",
+    "path": "models/mini/model.safetensors",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors",
+    "bytes": 90868376,
+    "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+  },
+  {
+    "group": "mini",
+    "path": "models/mini/config.json",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+    "bytes": 612,
+    "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+  },
+  {
+    "group": "mini",
+    "path": "models/mini/tokenizer.json",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+    "bytes": 466247,
+    "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  {
+    "group": "contriever",
+    "path": "models/contriever/pytorch_model.bin",
+    "url": "https://huggingface.co/facebook/contriever/resolve/2bd46a25019aeea091fd42d1f0fd4801675cf699/pytorch_model.bin",
+    "bytes": 438007537,
+    "sha256": "d0b6e2516913f812360475154323f50e2b1e1da0ce6a435175e08f218784c6fb"
+  },
+  {
+    "group": "contriever",
+    "path": "models/contriever/config.json",
+    "url": "https://huggingface.co/facebook/contriever/resolve/2bd46a25019aeea091fd42d1f0fd4801675cf699/config.json",
+    "bytes": 619,
+    "sha256": "56dc991b1bc2b4c52208e2c4c88e46b9e4a31a4bbaa335f2319e3dcdb8ed33be"
+  },
+  {
+    "group": "contriever",
+    "path": "models/contriever/tokenizer.json",
+    "url": "https://huggingface.co/facebook/contriever/resolve/2bd46a25019aeea091fd42d1f0fd4801675cf699/tokenizer.json",
+    "bytes": 466081,
+    "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+  }
+]

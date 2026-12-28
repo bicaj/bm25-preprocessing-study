@@ -1,0 +1,66 @@
+{
+ "turn": {
+  "n": 1533,
+  "mean": {
+   "1 split on spaces (README)": {
+    "ndcg@10": 0.29860435169789507,
+    "recall_any@5": 0.35551206784083494,
+    "recall_all@5": 0.2922374429223744
+   },
+   "2 + lowercase": {
+    "ndcg@10": 0.3060787587837186,
+    "recall_any@5": 0.35290280495759946,
+    "recall_all@5": 0.28897586431833006
+   },
+   "3 + drop punctuation": {
+    "ndcg@10": 0.4259444262632387,
+    "recall_any@5": 0.4866275277234181,
+    "recall_all@5": 0.4024787997390737
+   },
+   "4 + stop words, stemming": {
+    "ndcg@10": 0.4571322486561777,
+    "recall_any@5": 0.5303326810176126,
+    "recall_all@5": 0.4246575342465753
+   }
+  },
+  "gain": {
+   "4 + stop words, stemming | 1 split on spaces (README)": [
+    0.1585278969582832,
+    0.14032870125001767,
+    0.1735116839702681
+   ]
+  }
+ },
+ "session": {
+  "n": 1536,
+  "mean": {
+   "1 split on spaces (README)": {
+    "ndcg@10": 0.6673428684885563,
+    "recall_any@5": 0.7623697916666666,
+    "recall_all@5": 0.6315104166666666
+   },
+   "2 + lowercase": {
+    "ndcg@10": 0.6686900191014794,
+    "recall_any@5": 0.765625,
+    "recall_all@5": 0.6354166666666666
+   },
+   "3 + drop punctuation": {
+    "ndcg@10": 0.7726816560742827,
+    "recall_any@5": 0.86328125,
+    "recall_all@5": 0.7376302083333334
+   },
+   "4 + stop words, stemming": {
+    "ndcg@10": 0.7908459200630295,
+    "recall_any@5": 0.8802083333333334,
+    "recall_all@5": 0.7604166666666666
+   }
+  },
+  "gain": {
+   "4 + stop words, stemming | 1 split on spaces (README)": [
+    0.12350305157447278,
+    0.111255646961659,
+    0.13562873472200135
+   ]
+  }
+ }
+}

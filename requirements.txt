@@ -1,0 +1,6 @@
+numpy==2.3.5
+rank-bm25==0.2.2
+PyStemmer==3.2.1
+ijson==3.6.0
+matplotlib==3.10.8
+typst==0.14.8

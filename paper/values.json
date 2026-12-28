@@ -1,0 +1,44 @@
+{
+  "means": {
+    "gorilla_contriever": "0.168",
+    "gorilla_full": "0.270",
+    "gorilla_lower_space": "0.186",
+    "gorilla_lower_ws": "0.186",
+    "gorilla_mini": "0.156",
+    "gorilla_space": "0.163",
+    "gorilla_stella": "0.278",
+    "gorilla_stem": "0.259",
+    "gorilla_stop": "0.262",
+    "gorilla_words": "0.234",
+    "locomo_contriever": "0.419",
+    "locomo_full": "0.423",
+    "locomo_lower_space": "0.277",
+    "locomo_lower_ws": "0.277",
+    "locomo_mini": "0.370",
+    "locomo_space": "0.268",
+    "locomo_stella": "0.455",
+    "locomo_stem": "0.422",
+    "locomo_stop": "0.385",
+    "locomo_words": "0.389"
+  },
+  "rerank": {
+    "contriever": [
+      "37.7%",
+      "44.9%",
+      "+7.2",
+      "[+2.9, +11.5]"
+    ],
+    "mini": [
+      "35.1%",
+      "42.2%",
+      "+7.2",
+      "[+3.1, +11.5]"
+    ],
+    "stella": [
+      "38.9%",
+      "48.7%",
+      "+9.8",
+      "[+5.7, +13.8]"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+/data/
+/models/
+/.venv/
+/.checkpoints/
+/scratch/
+*.inprogress
+*.part
+*.py[co]
+__pycache__/
+.ruff_cache/
